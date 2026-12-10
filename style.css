@@ -245,3 +245,36 @@ body {
     font-size: 30px;
   }
 }
+.admin-box {
+  max-width: 400px;
+  margin: 80px auto;
+  padding: 30px;
+  background-color: white;
+  border-radius: 8px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.admin-box input {
+  padding: 12px;
+  border: 1px solid #c5cfe0;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+.admin-box button {
+  padding: 12px;
+  background-color: #1a2b4c;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.hidden {
+  display: none;
+}
