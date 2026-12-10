@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin - Doctor Public School</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <section class="admin-box" id="login-box">
+    <h2>Admin Login</h2>
+    <input type="email" id="admin-email" placeholder="Email">
+    <input type="password" id="admin-password" placeholder="Password">
+    <button type="button" id="login-btn">Login</button>
+    <p id="login-msg"></p>
+  </section>
+
+  <section class="admin-box hidden" id="panel-box">
+    <h2>Admin Panel</h2>
+    <p>Login kamyab raha.</p>
+    <button type="button" id="logout-btn">Logout</button>
+  </section>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="config.js"></script>
+  <script src="admin.js"></script>
+
+</body>
+</html>
